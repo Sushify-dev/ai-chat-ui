@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Dots</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex min-h-screen items-center justify-center bg-white">
+    <div class="flex w-full max-w-3xl gap-4 py-6">
+        <div class="shrink-0">
+            <div class="flex h-8 w-8 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-purple-600">
+                <svg class="h-4 w-4 text-white animate-pulse-slow" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                    <path d="M5 3v4"/>
+                    <path d="M19 17v4"/>
+                    <path d="M3 5h4"/>
+                    <path d="M17 19h4"/>
+                </svg>
+            </div>
+        </div>
+        <div class="flex flex-1 items-center">
+            <div class="flex items-center gap-1">
+                <div class="h-2 w-2 rounded-full bg-gray-900/40 animate-bounce" style="animation-delay: 0ms;"></div>
+                <div class="h-2 w-2 rounded-full bg-gray-900/40 animate-bounce" style="animation-delay: 150ms;"></div>
+                <div class="h-2 w-2 rounded-full bg-gray-900/40 animate-bounce" style="animation-delay: 300ms;"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
