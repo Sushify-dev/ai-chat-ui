@@ -17,7 +17,7 @@ export default function Home() {
     <div className="w-screen min-h-screen bg-background ">
       {/* Header */}
       <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-        <div className="container flex h-16 items-center justify-between px-4">
+        <div className="max-w-7xl mx-auto flex h-16 items-center justify-between px-4">
           <div className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-accent flex items-center justify-center">
               <Sparkles className="size-5 text-white" />
@@ -42,7 +42,7 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section className="container px-4 py-16 text-center">
+      <section className="w-full px-4 py-16 text-center">
         <div className="mx-auto max-w-3xl">
           <div className="inline-flex items-center gap-2 px-4 py-2 mb-6 rounded-full border bg-muted/50">
             <Sparkles className="size-4 text-primary" />
@@ -73,7 +73,7 @@ export default function Home() {
       </section>
 
       {/* Features */}
-      <section className="container px-4 py-12">
+      <section className="max-w-7xl mx-auto px-4 py-12">
         <div className="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
           <div className="p-6 rounded-lg border bg-card">
             <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
@@ -106,7 +106,7 @@ export default function Home() {
       </section>
 
       {/* Components Showcase */}
-      <section id="components" className="container px-4 py-16">
+      <section id="components" className="max-w-7xl mx-auto px-4 py-16">
         <div className="max-w-6xl mx-auto space-y-16">
 
           {/* Message Bubbles */}
@@ -273,7 +273,7 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="border-t py-12">
-        <div className="container px-4 text-center">
+        <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-sm text-muted-foreground">
             Built with Next.js, TypeScript, and Tailwind CSS.{" "}
             <a href="https://github.com" className="underline hover:text-foreground">
