@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Sidebar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    <!-- Sidebar based on your example structure -->
+    <div class="flex h-screen w-[280px] flex-col border-r border-gray-200 bg-white/95 backdrop-blur-sm">
+        <!-- Header -->
+        <div class="border-b border-gray-200 p-3">
+            <button class="flex w-full items-center justify-start gap-2 rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm font-medium text-gray-700 transition-colors duration-200 hover:bg-gray-100 focus:outline-none">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" x2="12" y1="5" y2="19"/>
+                    <line x1="5" x2="19" y1="12" y2="12"/>
+                </svg>
+                <span>New chat</span>
+            </button>
+        </div>
+
+        <!-- Chat List -->
+        <div class="flex-1 overflow-y-auto p-2">
+            <div class="space-y-1">
+                <!-- Active Chat Item -->
+                <div class="chat-item group relative w-full cursor-pointer rounded-lg bg-blue-50 px-3 py-2 text-left transition-colors duration-200 hover:bg-gray-100">
+                    <div class="flex items-start gap-2">
+                        <svg class="mt-0.5 h-4 w-4 shrink-0 text-gray-500" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <div class="flex-1 overflow-hidden">
+                            <p class="truncate text-sm font-medium text-gray-700">
+                                Website redesign ideas
+                            </p>
+                            <p class="text-xs text-gray-500">Nov 8</p>
+                        </div>
+                        <button class="flex h-7 w-7 items-center justify-center rounded-md opacity-0 transition-opacity hover:bg-gray-200 group-hover:opacity-100">
+                            <svg class="h-3 w-3" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="1"/>
+                                <circle cx="19" cy="12" r="1"/>
+                                <circle cx="5" cy="12" r="1"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Regular Chat Item -->
+                <div class="chat-item group relative w-full cursor-pointer rounded-lg px-3 py-2 text-left transition-colors duration-200 hover:bg-gray-100">
+                    <div class="flex items-start gap-2">
+                        <svg class="mt-0.5 h-4 w-4 shrink-0 text-gray-500" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <div class="flex-1 overflow-hidden">
+                            <p class="truncate text-sm font-medium text-gray-700">
+                                React performance tips
+                            </p>
+                            <p class="text-xs text-gray-500">Nov 7</p>
+                        </div>
+                        <button class="flex h-7 w-7 items-center justify-center rounded-md opacity-0 transition-opacity hover:bg-gray-200 group-hover:opacity-100">
+                            <svg class="h-3 w-3" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="1"/>
+                                <circle cx="19" cy="12" r="1"/>
+                                <circle cx="5" cy="12" r="1"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="chat-item group relative w-full cursor-pointer rounded-lg px-3 py-2 text-left transition-colors duration-200 hover:bg-gray-100">
+                    <div class="flex items-start gap-2">
+                        <svg class="mt-0.5 h-4 w-4 shrink-0 text-gray-500" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        <div class="flex-1 overflow-hidden">
+                            <p class="truncate text-sm font-medium text-gray-700">
+                                TypeScript generics
+                            </p>
+                            <p class="text-xs text-gray-500">Nov 6</p>
+                        </div>
+                        <button class="flex h-7 w-7 items-center justify-center rounded-md opacity-0 transition-opacity hover:bg-gray-200 group-hover:opacity-100">
+                            <svg class="h-3 w-3" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="1"/>
+                                <circle cx="19" cy="12" r="1"/>
+                                <circle cx="5" cy="12" r="1"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="border-t border-gray-200 p-3">
+            <p class="text-center text-xs text-gray-400">3 conversations</p>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.chat-item').forEach((item, index) => {
+            item.addEventListener('click', function(e) {
+                if (e.target.closest('button[class*="h-7"]')) return;
+
+                document.querySelectorAll('.chat-item').forEach(i => {
+                    i.classList.remove('bg-blue-50');
+                });
+                this.classList.add('bg-blue-50');
+
+                console.log('Switched to chat:', this.querySelector('p').textContent.trim());
+            });
+        });
+    </script>
+</body>
+</html>
