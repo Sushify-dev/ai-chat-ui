@@ -4,6 +4,12 @@ Beautiful, customizable AI chat UI components for React. Copy and paste into you
 
 ![AI Chat UI](https://img.shields.io/badge/React-18.x-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue) ![Tailwind CSS](https://img.shields.io/badge/Tailwind-3.x-blue) ![MIT License](https://img.shields.io/badge/License-MIT-green)
 
+## 🔗 Live Preview
+
+**[View Components & Copy Code →](https://sushify.dev/ai-chat-ui)**
+
+Browse all components with live previews and copy-paste ready code snippets.
+
 ## ✨ Features
 
 - 🎨 **Beautiful Designs** - Modern, polished components ready to use
@@ -33,7 +39,7 @@ npm install clsx tailwind-merge lucide-react
 pnpm add clsx tailwind-merge lucide-react
 ```
 
-2. **Add theme variables to your `globals.css`**:
+2. **Add theme variables to your CSS file** (e.g., `globals.css` or `index.css`):
 
 ```css
 @tailwind base;
