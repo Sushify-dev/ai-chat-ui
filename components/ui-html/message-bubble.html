@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Bubble</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white p-5">
+    <div class="mx-auto max-w-3xl space-y-3">
+        <!-- User Message -->
+        <div class="flex flex-row-reverse gap-3 py-3">
+            <!-- Avatar -->
+            <div class="shrink-0">
+                <div class="flex h-7 w-7 items-center justify-center rounded-full bg-blue-500">
+                    <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Message Content -->
+            <div class="flex max-w-[75%] flex-col items-end">
+                <div class="rounded-2xl rounded-tr-md bg-blue-500 px-4 py-2 text-sm leading-relaxed text-white">
+                    <div class="whitespace-pre-wrap break-words">Hello! Can you help me with something?</div>
+                </div>
+                <div class="mt-1 px-1 text-right text-xs text-gray-400">
+                    2:30 PM
+                </div>
+            </div>
+        </div>
+
+        <!-- Assistant Message -->
+        <div class="flex gap-3 py-3">
+            <!-- Avatar -->
+            <div class="shrink-0">
+                <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 to-purple-600">
+                    <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                        <path d="M5 3v4"/>
+                        <path d="M19 17v4"/>
+                        <path d="M3 5h4"/>
+                        <path d="M17 19h4"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Message Content -->
+            <div class="flex max-w-[75%] flex-col items-start">
+                <div class="rounded-2xl rounded-tl-md bg-gray-100 px-4 py-2 text-sm leading-relaxed text-gray-900">
+                    <div class="whitespace-pre-wrap break-words">Of course! I'd be happy to help you. What do you need assistance with?</div>
+                </div>
+                <div class="mt-1 px-1 text-left text-xs text-gray-400">
+                    2:30 PM
+                </div>
+            </div>
+        </div>
+
+        <!-- Another User Message -->
+        <div class="flex flex-row-reverse gap-3 py-3">
+            <div class="shrink-0">
+                <div class="flex h-7 w-7 items-center justify-center rounded-full bg-blue-500">
+                    <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="flex max-w-[75%] flex-col items-end">
+                <div class="rounded-2xl rounded-tr-md bg-blue-500 px-4 py-2 text-sm leading-relaxed text-white">
+                    <div class="whitespace-pre-wrap break-words">I'm working on a web development project and need some advice on best practices.</div>
+                </div>
+                <div class="mt-1 px-1 text-right text-xs text-gray-400">
+                    2:31 PM
+                </div>
+            </div>
+        </div>
+
+        <!-- Another Assistant Message -->
+        <div class="flex gap-3 py-3">
+            <div class="shrink-0">
+                <div class="flex h-7 w-7 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 to-purple-600">
+                    <svg class="h-4 w-4 text-white" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/>
+                        <path d="M5 3v4"/>
+                        <path d="M19 17v4"/>
+                        <path d="M3 5h4"/>
+                        <path d="M17 19h4"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="flex max-w-[75%] flex-col items-start">
+                <div class="rounded-2xl rounded-tl-md bg-gray-100 px-4 py-2 text-sm leading-relaxed text-gray-900">
+                    <div class="whitespace-pre-wrap break-words">Great! Web development is an exciting field. Let me share some key best practices:
+
+1. Write clean, semantic HTML
+2. Use CSS methodologies like BEM or utility-first approaches
+3. Optimize for performance and accessibility
+4. Test across different browsers and devices
+
+What specific area would you like to focus on?</div>
+                </div>
+                <div class="mt-1 px-1 text-left text-xs text-gray-400">
+                    2:31 PM
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
