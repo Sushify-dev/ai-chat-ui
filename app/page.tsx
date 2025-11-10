@@ -23,7 +23,7 @@ export default function Home() {
               <Sparkles className="size-5 text-white" />
             </div>
             <div>
-              <h1 className="text-lg font-bold">AI Chat UI</h1>
+              <h1 className="text-lg font-bold">@sushify-dev/ai-chat-ui</h1>
               <p className="text-xs text-muted-foreground">Beautiful React Components</p>
             </div>
           </div>

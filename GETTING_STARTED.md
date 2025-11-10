@@ -1,8 +1,8 @@
-# Getting Started with AI Chat UI
+# Getting Started with @sushify-dev/ai-chat-ui
 
 ## 🎯 Project Overview
 
-AI Chat UI is a collection of beautiful, copy-paste React components for building AI chat interfaces. Inspired by LangUI, this project focuses on providing pure UI components without business logic dependencies.
+@sushify-dev/ai-chat-ui is a collection of beautiful, copy-paste React components for building AI chat interfaces. Inspired by LangUI, this project focuses on providing pure UI components without business logic dependencies.
 
 ## 📁 Project Structure
 

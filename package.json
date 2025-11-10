@@ -2,7 +2,7 @@
   "name": "@sushify-dev/ai-chat-ui",
   "version": "0.1.0",
   "private": false,
-  "description": "Beautiful AI Chat UI Components for React - Copy & Paste",
+  "description": "AI Chat UI - Beautiful AI Chat UI Components for React - Copy & Paste",
   "license": "MIT",
   "scripts": {
     "dev": "next dev --turbopack",

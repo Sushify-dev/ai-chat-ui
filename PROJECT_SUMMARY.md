@@ -1,4 +1,4 @@
-# AI Chat UI - 项目总结
+# @sushify-dev/ai-chat-ui - 项目总结
 
 ## 🎉 项目完成状态
 

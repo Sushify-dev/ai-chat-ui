@@ -1,4 +1,4 @@
-# AI Chat UI
+# @sushify-dev/ai-chat-ui
 
 Beautiful, customizable AI chat UI components for React. Copy and paste into your apps.
 
