@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Input Bubble</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-5">
+    <div class="mx-auto max-w-2xl">
+        <div class="relative">
+            <div class="flex items-end gap-2 rounded-3xl border border-gray-200/20 bg-gray-50/30 p-2 shadow-sm transition-all focus-within:border-blue-500/30 focus-within:shadow-md">
+                <!-- Attach Button -->
+                <button
+                    type="button"
+                    class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-gray-500 transition-colors hover:bg-gray-100 hover:text-gray-900"
+                    aria-label="Attach file"
+                >
+                    <svg class="h-4 w-4" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48"/>
+                    </svg>
+                </button>
+
+                <!-- Input Area -->
+                <div class="flex-1">
+                    <div class="flex min-h-[44px] max-h-[140px] items-center px-2 py-2 text-base text-gray-900 outline-none focus:outline-none" contenteditable="false">
+                        <span class="text-gray-500/60 placeholder">Type your message...</span>
+                    </div>
+                </div>
+
+                <!-- Send Button -->
+                <div class="flex shrink-0 items-center gap-1">
+                    <button
+                        type="submit"
+                        class="send-button flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gray-100/50 text-gray-400 transition-all cursor-not-allowed"
+                        disabled
+                        aria-label="Send message"
+                    >
+                        <svg class="h-4 w-4" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Status Info -->
+        <div class="mt-2 flex items-center justify-between px-4 text-xs text-gray-400">
+            <span class="text-gray-400/50">
+                Enter to send • Shift+Enter for new line
+            </span>
+        </div>
+    </div>
+
+    <script>
+        const inputContent = document.querySelector('[contenteditable]');
+        const sendButton = document.querySelector('.send-button');
+        const placeholder = document.querySelector('.placeholder');
+
+        inputContent.addEventListener('click', function() {
+            this.contentEditable = true;
+            this.focus();
+        });
+
+        inputContent.addEventListener('input', function() {
+            const text = this.textContent.trim();
+            if (text) {
+                placeholder.style.display = 'none';
+                sendButton.disabled = false;
+                sendButton.classList.remove('bg-gray-100/50', 'text-gray-400', 'cursor-not-allowed');
+                sendButton.classList.add('bg-blue-500', 'hover:bg-blue-600', 'text-white', 'shadow-sm', 'cursor-pointer');
+            } else {
+                placeholder.style.display = 'inline';
+                sendButton.disabled = true;
+                sendButton.classList.add('bg-gray-100/50', 'text-gray-400', 'cursor-not-allowed');
+                sendButton.classList.remove('bg-blue-500', 'hover:bg-blue-600', 'text-white', 'shadow-sm', 'cursor-pointer');
+            }
+        });
+
+        inputContent.addEventListener('focus', function() {
+            if (!this.textContent.trim()) {
+                placeholder.style.display = 'none';
+            }
+        });
+
+        inputContent.addEventListener('blur', function() {
+            if (!this.textContent.trim()) {
+                placeholder.style.display = 'inline';
+            }
+        });
+
+        sendButton.addEventListener('click', function(e) {
+            if (!this.disabled) {
+                e.preventDefault();
+                const message = inputContent.textContent.trim();
+                console.log('Sending message:', message);
+                inputContent.textContent = '';
+                placeholder.style.display = 'inline';
+                this.disabled = true;
+                this.classList.add('bg-gray-100/50', 'text-gray-400', 'cursor-not-allowed');
+                this.classList.remove('bg-blue-500', 'hover:bg-blue-600', 'text-white', 'shadow-sm', 'cursor-pointer');
+            }
+        });
+    </script>
+</body>
+</html>
